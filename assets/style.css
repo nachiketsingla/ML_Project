@@ -1,0 +1,522 @@
+/* ====================================================================
+   DATA DETECTIVE - CLEAN EDITORIAL LIGHT THEME (assets/style.css)
+   Light canvas, deep navy headings, crisp hairline borders,
+   and restrained data-viz accents aligned with the project slides.
+   ==================================================================== */
+
+@import url('https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&display=swap');
+
+:root {
+    --bg-canvas: #f8fafc;
+    --bg-surface: #ffffff;
+    --bg-subtle: #f1f5f9;
+    --border-default: #e2e8f0;
+    --border-strong: #cbd5e1;
+    --ink-navy: #162238;
+    --ink-primary: #0f172a;
+    --ink-secondary: #475569;
+    --ink-muted: #64748b;
+    --accent-blue: #2563eb;
+    --accent-blue-hover: #1d4ed8;
+    --accent-teal: #0d9488;
+    --accent-amber: #d97706;
+    --accent-red: #dc2626;
+    --accent-indigo: #4f46e5;
+    --font-sans: 'Inter', -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+}
+
+/* Base App Container */
+.stApp {
+    background-color: var(--bg-canvas);
+    color: var(--ink-primary);
+    font-family: var(--font-sans);
+}
+
+/* Typography */
+h1,
+h2,
+h3,
+h4,
+h5,
+h6 {
+    font-family: var(--font-sans) !important;
+    letter-spacing: -0.02em;
+    color: var(--ink-navy);
+}
+
+p,
+span,
+label,
+div,
+li {
+    font-family: var(--font-sans);
+}
+
+code,
+pre {
+    font-family: var(--font-mono) !important;
+    background-color: var(--bg-subtle);
+    color: var(--ink-navy);
+    border-radius: 4px;
+}
+
+/* ---------------- HERO BLOCK ---------------- */
+.dd-hero {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-top: 4px solid var(--ink-navy);
+    border-radius: 8px;
+    padding: 2.25rem 2.25rem 2rem 2.25rem;
+    margin-bottom: 1.5rem;
+}
+
+.dd-eyebrow {
+    font-family: var(--font-mono);
+    font-size: 0.75rem;
+    font-weight: 600;
+    color: var(--accent-blue);
+    text-transform: uppercase;
+    letter-spacing: 0.08em;
+    margin-bottom: 0.5rem;
+}
+
+.dd-hero-title {
+    font-size: 2.5rem !important;
+    font-weight: 700 !important;
+    line-height: 1.15;
+    margin: 0 0 0.65rem 0;
+    color: var(--ink-navy) !important;
+}
+
+.dd-hero-subtitle {
+    font-size: 1.08rem;
+    color: var(--ink-secondary);
+    max-width: 720px;
+    line-height: 1.55;
+    margin: 0 0 1.25rem 0;
+}
+
+.dd-tag-row {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+}
+
+.dd-tag {
+    display: inline-block;
+    padding: 0.28rem 0.75rem;
+    border-radius: 6px;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-default);
+    color: var(--ink-secondary);
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 500;
+}
+
+/* ---------------- SURFACE CARDS ---------------- */
+.dd-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 8px;
+    padding: 1.35rem 1.5rem;
+    margin-bottom: 1rem;
+    box-shadow: 0 1px 2px rgba(15, 23, 42, 0.04);
+}
+
+.dd-card-blue {
+    border-left: 3px solid var(--accent-blue);
+}
+
+.dd-card-amber {
+    border-left: 3px solid var(--accent-amber);
+}
+
+.dd-card-red {
+    border-left: 3px solid var(--accent-red);
+}
+
+.dd-card-teal {
+    border-left: 3px solid var(--accent-teal);
+}
+
+/* ---------------- DETECTION MODULES GRID ---------------- */
+.dd-modules-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+    gap: 1rem;
+    margin: 0.75rem 0 1.25rem 0;
+}
+
+.dd-module-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 8px;
+    padding: 1.25rem 1.35rem;
+    transition: border-color 0.15s ease;
+}
+
+.dd-module-card:hover {
+    border-color: var(--border-strong);
+}
+
+.dd-module-num {
+    font-family: var(--font-mono);
+    font-size: 0.78rem;
+    font-weight: 600;
+    color: var(--accent-blue);
+    margin-bottom: 0.4rem;
+}
+
+.dd-module-title {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--ink-navy);
+    margin-bottom: 0.4rem;
+}
+
+.dd-module-desc {
+    font-size: 0.88rem;
+    color: var(--ink-secondary);
+    line-height: 1.5;
+    margin: 0;
+}
+
+/* ---------------- PIPELINE FLOW ---------------- */
+.dd-pipeline-flow {
+    display: flex;
+    flex-wrap: wrap;
+    gap: 0.5rem;
+    align-items: center;
+    margin: 1rem 0;
+}
+
+.dd-pipeline-step {
+    background: var(--bg-canvas);
+    border: 1px solid var(--border-default);
+    border-top: 3px solid var(--ink-navy);
+    border-radius: 6px;
+    padding: 0.85rem 0.9rem;
+    text-align: left;
+    min-width: 145px;
+    flex: 1;
+}
+
+.dd-pipeline-step-num {
+    font-family: var(--font-mono);
+    font-size: 0.72rem;
+    font-weight: 600;
+    color: var(--ink-muted);
+    margin-bottom: 0.2rem;
+}
+
+.dd-pipeline-step-title {
+    font-size: 0.92rem;
+    font-weight: 600;
+    color: var(--ink-navy);
+    margin-bottom: 0.2rem;
+}
+
+.dd-pipeline-step-desc {
+    font-size: 0.78rem;
+    color: var(--ink-secondary);
+    line-height: 1.35;
+}
+
+.dd-pipeline-arrow {
+    color: var(--ink-muted);
+    font-size: 1rem;
+    font-weight: 600;
+    padding: 0 0.15rem;
+}
+
+.dd-methods-row {
+    padding: 0.65rem 0.9rem;
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-default);
+    border-radius: 6px;
+    color: var(--ink-secondary);
+    font-size: 0.84rem;
+    margin-top: 0.75rem;
+}
+
+/* ---------------- STEPPER ---------------- */
+.dd-stepper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 1rem;
+    margin: 1.25rem 0;
+    padding: 1rem 1.25rem;
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 8px;
+}
+
+.dd-step-item {
+    display: flex;
+    align-items: center;
+    gap: 0.7rem;
+    flex: 1;
+}
+
+.dd-step-num {
+    width: 28px;
+    height: 28px;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-weight: 600;
+    font-size: 0.82rem;
+    font-family: var(--font-mono);
+    flex-shrink: 0;
+}
+
+.dd-step-item.active .dd-step-num {
+    background: var(--ink-navy);
+    color: #ffffff;
+}
+
+.dd-step-item.inactive .dd-step-num {
+    background: var(--bg-subtle);
+    color: var(--ink-muted);
+    border: 1px solid var(--border-default);
+}
+
+.dd-step-text {
+    display: flex;
+    flex-direction: column;
+}
+
+.dd-step-title {
+    font-size: 0.9rem;
+    font-weight: 600;
+    color: var(--ink-navy);
+}
+
+.dd-step-desc {
+    font-size: 0.76rem;
+    color: var(--ink-muted);
+}
+
+/* ---------------- KPI METRICS ---------------- */
+.dd-kpi-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(150px, 1fr));
+    gap: 0.85rem;
+    margin-bottom: 1.15rem;
+}
+
+.dd-kpi-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 8px;
+    padding: 1rem 1.1rem;
+    text-align: left;
+}
+
+.dd-kpi-title {
+    font-size: 0.74rem;
+    text-transform: uppercase;
+    letter-spacing: 0.05em;
+    color: var(--ink-muted);
+    font-weight: 600;
+    margin-bottom: 0.35rem;
+}
+
+.dd-kpi-value {
+    font-size: 1.75rem;
+    font-weight: 700;
+    color: var(--ink-navy);
+    font-family: var(--font-mono);
+    line-height: 1.15;
+}
+
+.dd-kpi-value.blue {
+    color: var(--accent-blue);
+}
+
+.dd-kpi-value.indigo {
+    color: var(--accent-indigo);
+}
+
+.dd-kpi-value.red {
+    color: var(--accent-red);
+}
+
+.dd-kpi-value.amber {
+    color: var(--accent-amber);
+}
+
+.dd-kpi-value.teal {
+    color: var(--accent-teal);
+}
+
+/* ---------------- SEVERITY BADGES ---------------- */
+.dd-badge {
+    display: inline-flex;
+    align-items: center;
+    padding: 0.25rem 0.7rem;
+    border-radius: 9999px;
+    font-size: 0.74rem;
+    font-weight: 600;
+    font-family: var(--font-mono);
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+}
+
+.dd-badge-high {
+    background: #fef2f2;
+    border: 1px solid #fecaca;
+    color: #b91c1c;
+}
+
+.dd-badge-med {
+    background: #fffbeb;
+    border: 1px solid #fde68a;
+    color: #b45309;
+}
+
+.dd-badge-low {
+    background: #eff6ff;
+    border: 1px solid #bfdbfe;
+    color: #1d4ed8;
+}
+
+.dd-badge-clean {
+    background: #f0fdfa;
+    border: 1px solid #99f6e4;
+    color: #0f766e;
+}
+
+/* ---------------- NOTICE BANNER ---------------- */
+.dd-notice {
+    background: var(--bg-subtle);
+    border: 1px solid var(--border-default);
+    border-left: 3px solid var(--ink-navy);
+    border-radius: 6px;
+    padding: 0.75rem 1rem;
+    margin: 0.75rem 0 1.25rem 0;
+    color: var(--ink-secondary);
+    font-size: 0.85rem;
+    line-height: 1.45;
+}
+
+/* ---------------- TEAM / AUTHORS ---------------- */
+.dd-team-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(220px, 1fr));
+    gap: 1rem;
+    margin-top: 0.75rem;
+}
+
+.dd-author-card {
+    background: var(--bg-surface);
+    border: 1px solid var(--border-default);
+    border-radius: 8px;
+    padding: 1.1rem 1.25rem;
+}
+
+.dd-author-name {
+    font-size: 1rem;
+    font-weight: 600;
+    color: var(--ink-navy);
+    margin-bottom: 0.15rem;
+}
+
+.dd-author-meta {
+    font-family: var(--font-mono);
+    font-size: 0.8rem;
+    color: var(--ink-muted);
+}
+
+/* ---------------- FOOTER ---------------- */
+.dd-footer {
+    text-align: center;
+    padding: 1.5rem 1rem 1rem 1rem;
+    margin-top: 2.5rem;
+    border-top: 1px solid var(--border-default);
+    color: var(--ink-muted);
+    font-size: 0.82rem;
+    font-family: var(--font-mono);
+}
+
+/* ---------------- STREAMLIT COMPONENT OVERRIDES ---------------- */
+div[data-testid="stTabs"] button {
+    font-family: var(--font-sans) !important;
+    font-weight: 500;
+    font-size: 0.9rem;
+    color: var(--ink-secondary);
+    padding: 0.5rem 1rem;
+}
+
+div[data-testid="stTabs"] button[aria-selected="true"] {
+    color: var(--accent-blue) !important;
+    border-bottom: 2px solid var(--accent-blue) !important;
+    font-weight: 600;
+}
+
+div.stButton > button[kind="primary"],
+div.stButton > button[data-testid="stBaseButton-primary"] {
+    background: linear-gradient(135deg, #00f0ff 0%, #38bdf8 50%, #a855f7 100%) !important;
+    color: #05070c !important;
+    font-weight: 700 !important;
+    font-size: 0.96rem !important;
+    letter-spacing: 0.02em;
+    border: none !important;
+    border-radius: 10px !important;
+    padding: 0.6rem 1.4rem !important;
+    box-shadow: 0 4px 18px rgba(0, 210, 255, 0.35), 0 0 12px rgba(168, 85, 247, 0.25), inset 0 1px 0 rgba(255, 255, 255, 0.55) !important;
+    transition: all 0.25s ease !important;
+}
+
+div.stButton > button[kind="primary"]:hover,
+div.stButton > button[data-testid="stBaseButton-primary"]:hover {
+    box-shadow: 0 6px 26px rgba(0, 210, 255, 0.55), 0 0 18px rgba(168, 85, 247, 0.45), inset 0 1px 0 rgba(255, 255, 255, 0.7) !important;
+    transform: translateY(-2px) !important;
+}
+
+div.stButton > button:not([kind="primary"]):not([data-testid="stBaseButton-primary"]),
+div[data-testid="stDownloadButton"] > button {
+    background-color: var(--bg-surface) !important;
+    border: 1px solid var(--border-strong) !important;
+    color: var(--ink-primary) !important;
+    font-weight: 600 !important;
+    border-radius: 10px !important;
+    padding: 0.6rem 1.25rem !important;
+    box-shadow: 0 1px 3px rgba(15, 23, 42, 0.06) !important;
+    transition: all 0.2s ease !important;
+}
+
+div.stButton > button:not([kind="primary"]):not([data-testid="stBaseButton-primary"]):hover,
+div[data-testid="stDownloadButton"] > button:hover {
+    background-color: #ffffff !important;
+    border-color: #38bdf8 !important;
+    color: #1d4ed8 !important;
+    box-shadow: 0 4px 16px rgba(56, 189, 248, 0.22), 0 0 10px rgba(168, 85, 247, 0.14) !important;
+    transform: translateY(-1px) !important;
+}
+
+div[data-testid="stFileUploader"] {
+    background: var(--bg-surface);
+    border: 1.5px dashed var(--border-strong);
+    border-radius: 8px;
+    padding: 1rem;
+}
+
+div[data-testid="stFileUploader"]:hover {
+    border-color: var(--accent-blue);
+}
+
+section[data-testid="stSidebar"] {
+    background-color: var(--bg-surface) !important;
+    border-right: 1px solid var(--border-default);
+}
+
+div[data-testid="stDataFrame"] {
+    border: 1px solid var(--border-default);
+    border-radius: 6px;
+    overflow: hidden;
+}
