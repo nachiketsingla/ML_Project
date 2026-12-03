@@ -197,18 +197,11 @@ def create_presentation():
     p_team_h.font.color.rgb = COLOR_VIOLET
 
     p_t1 = tf_team.add_paragraph()
-    p_t1.text = "Akshat Gupta (1024030605)"
+    p_t1.text = "Nachiket Singla (1024170077)"
     p_t1.font.name = FONT_BODY
     p_t1.font.size = Pt(13)
     p_t1.font.bold = True
     p_t1.font.color.rgb = COLOR_WHITE
-
-    p_t2 = tf_team.add_paragraph()
-    p_t2.text = "Jasmine Kaur (1024030011)"
-    p_t2.font.name = FONT_BODY
-    p_t2.font.size = Pt(13)
-    p_t2.font.bold = True
-    p_t2.font.color.rgb = COLOR_WHITE
 
     p_course = tf_team.add_paragraph()
     p_course.text = "Course: UMI501 • Machine Learning Project"
@@ -995,7 +988,7 @@ def create_presentation():
     p_ty.alignment = PP_ALIGN.CENTER
 
     p_tyn = tf_ty.add_paragraph()
-    p_tyn.text = "Akshat Gupta (1024030605)   •   Jasmine Kaur (1024030011)"
+    p_tyn.text = "Nachiket Singla (1024170077)"
     p_tyn.font.name = FONT_BODY
     p_tyn.font.size = Pt(13)
     p_tyn.font.bold = True

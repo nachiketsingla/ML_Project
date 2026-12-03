@@ -180,12 +180,8 @@ def main():
         """
         <div class="dd-team-grid">
             <div class="dd-author-card">
-                <div class="dd-author-name">Jasmine Kaur</div>
-                <div class="dd-author-meta">1024030011</div>
-            </div>
-            <div class="dd-author-card">
-                <div class="dd-author-name">Akshat Gupta</div>
-                <div class="dd-author-meta">1024030605</div>
+                <div class="dd-author-name">Nachiket Singla</div>
+                <div class="dd-author-meta">1024170077</div>
             </div>
         </div>
         <div class="dd-footer">
